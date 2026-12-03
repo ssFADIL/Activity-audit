@@ -23,7 +23,7 @@ In the AWS search bar, type CloudTrail.
 
 Select AWS CloudTrail.
 
-<img width="1870" height="892" alt="image" src="https://github.com/user-attachments/assets/27f3e4b1-dbda-42c9-86fa-cc3e76862b74" />
+<img width="1261" height="560" alt="Screenshot 2026-12-03 141522" src="https://github.com/user-attachments/assets/b404b191-dee5-45b7-b319-076c1e4c3d94" />
 
 # Step 2: Open Event History
 In the CloudTrail navigation menu, select Event history.
@@ -38,7 +38,8 @@ Event source
 Resource type
 Resource name
 
-<img width="1886" height="872" alt="image" src="https://github.com/user-attachments/assets/e1be5cf7-3337-40af-a3e5-701f7fa76119" />
+<img width="1248" height="537" alt="Screenshot 2026-12-03 141533" src="https://github.com/user-attachments/assets/e380b037-1f15-4d8d-8998-841f1254a0d8" />
+
 
 # PART B - ANALYZE A CLOUDTRAIL EVENT
 Step 3: Select an Event
