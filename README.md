@@ -1,8 +1,8 @@
 # EXPERIMENT 5 - AUDITING CLOUD ACTIVITY USING AWS CLOUDTRAIL
 
-NAME: S,SYED ADIL
+NAME: SYED FADIL S
 
-REG. NO: 212225040453
+REG. NO: 212225040454
 
 # OBJECTIVE
 To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and analyzing recorded AWS events and identifying important audit information such as user identity, event name, event time, AWS service, region, and operation status.
